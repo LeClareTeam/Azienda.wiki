@@ -1,1 +1,4 @@
-               ![Logo](https://github.com/LeClareTeam/Azienda/blob/master/CatturaLogo.PNG) Benvenuti nella nostra pagina!
+![Logo](https://github.com/LeClareTeam/Azienda/blob/master/CatturaLogo.PNG)  
+ **_Benvenuti nella nostra pagina!_**
+
+
