@@ -1,1 +1,1 @@
-![Logo](https://github.com/LeClareTeam/Azienda/blob/master/CatturaLogo.PNG)Welcome to the Azienda wiki!
+               ![Logo](https://github.com/LeClareTeam/Azienda/blob/master/CatturaLogo.PNG) Benvenuti nella nostra pagina!
