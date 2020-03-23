@@ -87,6 +87,15 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 
 # Analisi Risorse
 
+_**Project Manager**_ :
+_**Tech Manager**_ : 
+Lead Designer : 
+_**Documentation Developer**_ : 
+_**Tester**_ : 
+_**Back-end Developer**_ : 
+_**Front-end Developer**_ : 
+_****Full-Stack Developer****_ : 
+
 
 
 
