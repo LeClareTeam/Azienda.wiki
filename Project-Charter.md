@@ -77,3 +77,4 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
   * Lista di tutti gli articoli comprati
 
  
+# Word BreakDown Structure (WBS)
