@@ -66,4 +66,14 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
 La PGC-Society ha deciso di impostare dei vincoli da rispettare : 
 
   * Applicazione deve essere facile ed intuibile
-  * 
+  * L'interfaccia deve essere facile ed intuibile
+  * Sicurezza nel login
+  * Sicurezza nella gestione dati
+  * Accuratezza nei dati del database
+  * L'applicazione deve essere sicura
+  * Accesso ad internet per poter accede all'applicazione
+  * Registrasi per poter usare l'applicazione
+  * Possibile Registrazione tramite Social Network
+  * Lista di tutti gli articoli comprati
+
+ 
