@@ -18,7 +18,7 @@ Questo sistema si basa su database relazionale con funzioni di ricerca. Inoltre 
 Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata e precisa.
 
 ### Gestione Account
-L'utente può creare un nuovo account
+
      1. Nome
      2. Cognome
      3. Data di Nascita
