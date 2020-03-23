@@ -130,3 +130,13 @@ L'analisi dei costi è suddivisa in tre parti:
 
 
 # Procedura di verifica dell'avanzamento dei lavori
+
+  1. Gestione richiesta cliente
+  2. Revisione proposta
+  3. Revisione Requisiti
+  4. Revisione del Codice
+  5. Collaudo totale
+  6. Primo Avvio
+  7. Collaudo Finale
+  8. Chiusura Progetto
+  9. Lancio Progetto
