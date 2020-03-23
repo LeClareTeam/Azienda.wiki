@@ -82,3 +82,29 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 
 ![](https://github.com/LeClareTeam/Azienda/blob/master/WBS.PNG)
 
+
+
+
+# Analisi Risorse
+
+
+
+
+# Matrice delle Responsabilità (RACI)
+
+
+
+
+
+# Analisi dei Rischi
+
+  * Dettagli mancanti richiesti dal cliente
+  * Eventuali problemi all'interno del Team
+  * Prolungamento dei lavori
+  * Eccessive richieste da parte dell'utente che il server non riesce a gestire
+  * Applicazione non compatibile con tutti i dispositivi
+  * Eventuali problemi tecnici
+  * Qualità del prodotto finale non soddisfaciente
+  * Calamità naturali
+
+
