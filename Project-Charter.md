@@ -36,6 +36,21 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
      4. Recupero Password
 
 ### Ricerca Attraverso Parole Chiave
-* 
+    1. L'utente può cercare un gioco cercando la casa produttrice
+    2. La ricerca sarà gestita tramite un filtro
+    3. La lista è presentata in ordine alfabetico
+ 
 ### Informazioni Sul Gioco
-### AboutGames
+    1. La ricerca dovrà fornire la data di pubblicazione 
+    2. La ricerca dovrà fornire l'anno di pubblicazioni
+    3. La ricerca dovrà fornire tutte le informazioni necessarie 
+    4. Verrà presentato il prezzo
+
+### Dettagli Pagamento
+    1. Effettuare il login
+    2. Inserire il prodotto nel pacchetto
+    3. Scegliere il metodo di pagamento
+    4. Inserire i dati del pagamento
+    5. Procedere con l'acquisto
+
+-
