@@ -62,5 +62,8 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
    5. _**Utenti**_ : tutti coloro che usufruiscono dell'applicazione
 
 
+# Ambito di Progetto
+La PGC-Society ha deciso di impostare dei vincoli da rispettare : 
 
-   
+  * Applicazione deve essere facile ed intuibile
+  * 
