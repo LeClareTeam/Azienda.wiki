@@ -80,3 +80,5 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 # Word BreakDown Structure (WBS)
 
 
+![](https://github.com/LeClareTeam/Azienda/blob/master/Cattura.PNG)
+
