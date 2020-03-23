@@ -53,4 +53,11 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
     4. Inserire i dati del pagamento
     5. Procedere con l'acquisto
 
--
+
+# Attori Principali e il loro Ruolo
+   1. _**Project Manager**_
+   2. _**Cliente**_
+   3. _**Sviluppatori**_
+   4. _**Autori**_
+   5. _**Utenti**_
+   
