@@ -117,3 +117,14 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
   * Calamità naturali
 
 
+# Piano-Logico-Temporale
+
+
+# Analisi dei Costi
+
+L'analisi dei costi è suddivisa in tre parti:
+
+
+
+
+# Procedura di verifica dell'avanzamento dei lavori
