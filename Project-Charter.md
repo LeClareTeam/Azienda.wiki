@@ -60,4 +60,7 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
    3. _**Sviluppatori**_ : Le Clare Company
    4. _**Autori**_ : Le Clare Company
    5. _**Utenti**_ : tutti coloro che usufruiscono dell'applicazione
+
+
+
    
