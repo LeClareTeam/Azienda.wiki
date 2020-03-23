@@ -124,6 +124,8 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 
 L'analisi dei costi è suddivisa in tre parti:
 
+![](https://github.com/LeClareTeam/Azienda/blob/master/Costi.PNG)
+
 
 
 
