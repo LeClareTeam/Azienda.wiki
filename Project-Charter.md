@@ -102,7 +102,7 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 # Matrice delle Responsabilità (RACI)
 
 
-
+![](https://github.com/LeClareTeam/Azienda/blob/master/RACI.PNG)
 
 
 # Analisi dei Rischi
