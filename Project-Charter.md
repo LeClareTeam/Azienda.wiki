@@ -17,7 +17,7 @@ Questo sistema si basa su database relazionale con funzioni di ricerca. Inoltre 
 
 Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata e precisa.
 
-### Gestione Account
+### CreazioneAccount
 
      1. Nome
      2. Cognome
@@ -28,11 +28,13 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
      7. Eamil 
      8. Password
      9. Coordinate bancarie
+
 ### Sicurezza Account
      1. Sicurezza Accesso
      2. Garantire Segretezza
      3. Recupero Email
      4. Recupero Password
+
 ### Ricerca Attraverso Parole Chiave
 * 
 ### Informazioni Sul Gioco
