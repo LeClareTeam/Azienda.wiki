@@ -87,14 +87,14 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 
 # Analisi Risorse
 
-  *  _**Project Manager**_ :
-  * _**Tech Manager**_ : 
-  * Lead Designer : 
-  * _**Documentation Developer**_ : 
-  * _**Tester**_ : 
-  * _**Back-end Developer**_ : 
-  * _**Front-end Developer**_ : 
-  * _****Full-Stack Developer****_ : 
+  *  _**Project Manager**_ : Giorgi Enrico
+  * _**Tech Manager**_ : Giorgi Enrico
+  * _**Lead Designer**_ : Giorgi Enrico. Sara D'apice, Francesco Cilurzo
+  * _**Documentation Developer**_ : Giorgi Enrico. Sara D'apice, Francesco Cilurzo
+  * _**Tester**_ : Sara D'apice, Francesco Cilurzo
+  * _**Back-end Developer**_ : Francesco Cilurzo
+  * _**Front-end Developer**_ : Sara D'apice
+  * _****Full-Stack Developer****_ : Sara D'apice, Francesco Cilurzo
 
 
 
