@@ -1,1 +1,1 @@
-**## Breve descrizione dell'idea**
+## Breve descrizione dell'idea
