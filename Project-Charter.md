@@ -119,7 +119,7 @@ La PGC-Society ha deciso di impostare dei vincoli da rispettare :
 
 # Piano-Logico-Temporale
 
-![](https://github.com/LeClareTeam/Azienda/blob/master/Gant.PNG)
+![](https://github.com/LeClareTeam/Azienda/blob/master/Gant.png)
 
 # Analisi dei Costi
 
