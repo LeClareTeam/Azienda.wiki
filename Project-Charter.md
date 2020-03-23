@@ -55,9 +55,9 @@ Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata
 
 
 # Attori Principali e il loro Ruolo
-   1. _**Project Manager**_
-   2. _**Cliente**_
-   3. _**Sviluppatori**_
-   4. _**Autori**_
-   5. _**Utenti**_
+   1. _**Project Manager**_ : Enrico Giorgi
+   2. _**Cliente**_ : PGC-Society
+   3. _**Sviluppatori**_ : Le Clare Company
+   4. _**Autori**_ : Le Clare Company
+   5. _**Utenti**_ : tutti coloro che usufruiscono dell'applicazione
    
