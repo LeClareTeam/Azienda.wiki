@@ -11,4 +11,29 @@ Questo sistema si basa su database relazionale con funzioni di ricerca. Inoltre 
 * Velocità e affidabilità nella ricerca del gioco 
 * Interfaccia user-friendly accessibile a tutti
 * il database dovrà essere sempre aggiornato e consistente 
+
+
+## Obiettivi/Specifiche
+
+Abbiamo deciso di suddividere le specifiche per una descrizione più dettagliata e precisa.
+
+### Gestione Account
+* L'utente può creare un nuovo account
+     1. Nome
+     2. Cognome
+     3. Data di Nascita
+     4. Codice Fiscale
+     5. Indirizzo
+     6. Cellulare 
+     7. Eamil 
+     8. Password
+     9. Coordinate bancarie
+### Sicurezza Account
+     1. Sicurezza Accesso
+     2. Garantire Segretezza
+     3. Recupero Email
+     4. Recupero Password
+### Ricerca Attraverso Parole Chiave
 * 
+### Informazioni Sul Gioco
+### AboutGames
