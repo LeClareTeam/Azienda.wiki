@@ -58,6 +58,33 @@ In questa parte abbiamo deciso di descrivere e presentare le diverse funzione ch
 * **GUI**
 * **Registrazione**
 * **Login**
-* **Gestione Account**
+* **Metodo di Pagamento**
 
 ### GUI
+
+* Sarà presente un'interfaccia per la ricerca dei video giochi;
+* Sarà presente un'interfaccia per controllare il proprio account;
+* L'utente potrà ricercare i videogiochi e comprarli;
+* L'utente potrà moodificare il proprio account;
+* Sarà presente un filtro per la ricerca dei videogiochi;
+
+
+### Registrazione
+
+Creazione del proprio account:
+
+1. Nome 
+2. Cognome
+3. Data di nascita
+4. Luogo di Nascita
+5. Codice fiscale
+6. indirizzo
+7. CAP
+8. Provincia
+8. Inserimento E-mail
+9. Inserimento password
+10. Conferma password
+11. Numero di cellulare
+
+Dopo aver completato la registrazione l'utente potrà annullare o confermare l'operazione. Se avrà confermato il tutto gli verrà inviata un mail all'indirizzo di posta elettronica inserito precedentemente. Una volta confermato all'interno della mail l'account sarà pronto per l'utilizzo.
+
