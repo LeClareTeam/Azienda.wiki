@@ -88,3 +88,24 @@ Creazione del proprio account:
 
 Dopo aver completato la registrazione l'utente potrà annullare o confermare l'operazione. Se avrà confermato il tutto gli verrà inviata un mail all'indirizzo di posta elettronica inserito precedentemente. Una volta confermato all'interno della mail l'account sarà pronto per l'utilizzo.
 
+
+### Login
+
+Una volta completata la registrazione accendendo al sito :
+
+* Sarà presente una login dove inserire le proprie credenziali;
+* In caso di errore, password/e-mail errati, ci sarà un alert che indicherà l'errore:
+* Recupero password;
+* Recupero E-Mail;
+
+
+### Metodo di Pagamento
+
+Per poter comprare un gioco l'utente potrà:
+
+* Scegliere un metodo di pagamento;
+* Inserire il tipo di carta che preferisce;
+* Inserire tutti i codici della carta;
+* Confermare o annullare l'ordine;
+* Alert se l'acquisto non è andato a buon fine;
+* Il tutto sarà il più sicuro possbile;
