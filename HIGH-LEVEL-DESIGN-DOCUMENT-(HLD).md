@@ -13,6 +13,15 @@ All'interno di questo documento abbiamo deciso di suddividere in vari blocchi pe
 * **Lato Server**
 * **Database**
 
+## Comunicazione
+
+Ci sarà un comunicazione tra **Clients **e **Server** tramite protocollo **TCP/IP**. Il client farà una richiesta al server, a suo volta il server accetterà la richiesta ed effettuare un'interrogazione al database in base al tipo di richiesta; il server risponderà al client restituendo l'esito dell'interrogazione. Se negativo ci sara un messaggio di errore.
+
+* Utilizzo protocollo TCP/IP;
+* Utilizzo di Socket TCP;
+* Utilizzo di un database;
+* Utilizzo di algoritmi di crittografia(RSA);
+
 
 ## Client
 Il lato client verrà definito tramite i seguenti requisiti : 
