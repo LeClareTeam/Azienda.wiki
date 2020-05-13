@@ -15,7 +15,7 @@ All'interno di questo documento abbiamo deciso di suddividere in vari blocchi pe
 
 ## Comunicazione
 
-Ci sarà un comunicazione tra **Clients **e **Server** tramite protocollo **TCP/IP**. Il client farà una richiesta al server, a suo volta il server accetterà la richiesta ed effettuare un'interrogazione al database in base al tipo di richiesta; il server risponderà al client restituendo l'esito dell'interrogazione. Se negativo ci sara un messaggio di errore.
+Ci sarà un comunicazione tra **Clients** e **Server** tramite protocollo **TCP/IP**. Il client farà una richiesta al server, a suo volta il server accetterà la richiesta ed effettuare un'interrogazione al database in base al tipo di richiesta; il server risponderà al client restituendo l'esito dell'interrogazione. Se negativo ci sara un messaggio di errore.
 
 ![](https://github.com/LeClareTeam/Azienda/blob/master/Schema1.PNG)
 
