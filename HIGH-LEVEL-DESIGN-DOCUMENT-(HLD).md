@@ -34,9 +34,30 @@ La gestione del lato FRONT-END sarà assegnato a **Francesco Cilurzo** ed **Enri
 * Dovrà supportare da OS datati;
 * Gestione aggiornata dell'OverLoad;
 * Gestione ripristino dati;
+* Sicurezza nella comunicazione;
 * Dovrà essere testato;
 
 La gestione del lato BACK-END sarà assegnato a **Sara D'apice** ed **Francesco Cilurzo**.
 
 
 ## Databases
+
+* Gestione di tutto il database;
+* Grafica user-friendly per una facile funzione;
+* Gestione delle interrogazioni;
+* Sicurezza dei dati;
+* Gestione delle relazioni tra tabelle (vincoli d'integrità referenziale);
+
+La gestione del database è stata affidata a **Giorgi Enrico**
+
+
+# Funzioni e Interazioni
+
+In questa parte abbiamo deciso di descrivere e presentare le diverse funzione che possono essere effettuate sul sito dividendo il tutto in diverse sezioni:
+
+* **GUI**
+* **Registrazione**
+* **Login**
+* **Gestione Account**
+
+### GUI
